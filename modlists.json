@@ -1,0 +1,43 @@
+[
+  {
+    "title": "Lost World Reborn",
+    "description": "BETA 0.2. Lost World Reborn turns the Commonwealth into a harsher, darker, more dangerous wasteland: Survival rebalanced, new factions, gear, weapons, creatures, weather, sound and music, plus Lost World Reborn's own systems. Fallout 4 1.11.240 (Steam) with all six DLC. Read the install guide before you start.",
+    "author": "ScreamingLake",
+    "maintainers": [
+      "github/screaminglakereturns"
+    ],
+    "game": "fallout4",
+    "official": false,
+    "tags": [
+      "Survival",
+      "Hardcore",
+      "Horror",
+      "Total Overhaul",
+      "DLC Required",
+      "Steam"
+    ],
+    "nsfw": false,
+    "utility_list": false,
+    "image_contains_title": true,
+    "DisplayVersionOnlyInInstallerView": false,
+    "force_down": false,
+    "links": {
+      "image": "https://raw.githubusercontent.com/screaminglakereturns/lwr-wabbajack/main/lwr-gallery.png",
+      "readme": "https://lwr.screaminglake.com/install/",
+      "download": "https://authored-files.wabbajack.org/Lost%20World%20Reborn.wabbajack_b4c7c11a-5766-4696-afd0-6b3c5109549d",
+      "machineURL": "LostWorldReborn",
+      "discordURL": "https://dsc.gg/slspace",
+      "websiteURL": "https://lwr.screaminglake.com/"
+    },
+    "download_metadata": {
+      "Hash": "aePifpqX57E=",
+      "Size": 24029402989,
+      "NumberOfArchives": 491,
+      "SizeOfArchives": 100636567181,
+      "NumberOfInstalledFiles": 60045,
+      "SizeOfInstalledFiles": 153633579612,
+      "TotalSize": 254270146793
+    },
+    "version": "0.2.0"
+  }
+]
